@@ -1,5 +1,5 @@
 <div align="left" style="position: relative;">
-<h1>BIT-SCRY</h1>
+<h1>Deep-Learning-Cryptocurrency-Forecasting-Engine</h1>
 <p align="left">
 	<em>Unveil Data's Secrets, Shape Tomorrow's Solutions</em>
 </p>
