@@ -120,7 +120,7 @@ Bit-Scry is a dynamic open-source project designed to enhance data analysis and 
 		<blockquote>
 			<table>
 			<tr>
-				<td><b><a href='https://github.com/Shrijeet14/Bit-Scry/blob/master/BitScry.ipynb'>BitScry.ipynb</a></b></td>
+				<td><b><a href='https://github.com/SYT20/Deep-Learning-Cryptocurrency-Forecasting-Engine/master/BitScry.ipynb'>BitScry.ipynb</a></b></td>
 				<td>- The file `BitScry.ipynb` serves as a Jupyter notebook within the project, likely functioning as a tool for data analysis, visualization, or experimental code testing<br>- Given its format and typical use case, this notebook is probably used for interactive data exploration or demonstrating specific functionalities with immediate output, which is common in data-driven projects or projects involving machine learning or statistical analysis.
 
 In the broader context of the project's architecture, `BitScry.ipynb` may play a crucial role in prototyping new features, analyzing performance metrics, or visualizing data trends before these elements are integrated into the main codebase<br>- It could also serve educational purposes, such as providing examples or tutorials for other developers working on the project, or for stakeholders reviewing project progress and outcomes.
@@ -128,7 +128,7 @@ In the broader context of the project's architecture, `BitScry.ipynb` may play a
 The placement and role of this notebook should be considered when planning further development, documentation, or when integrating its outputs into the project's production environment<br>- It is essential for iterative testing and presentation but may need adaptation or reimplementation in a more robust form for deployment within the project's final architecture.</td>
 			</tr>
 			<tr>
-				<td><b><a href='https://github.com/Shrijeet14/Bit-Scry/blob/master/requirements.txt'>requirements.txt</a></b></td>
+				<td><b><a href='https://github.com/SYT20/Deep-Learning-Cryptocurrency-Forecasting-Engine/master/requirements.txt'>requirements.txt</a></b></td>
 				<td>- The `requirements.txt` file serves as a critical component within the overall architecture of the codebase, primarily focusing on defining and managing the project's dependencies<br>- This file lists specific versions of libraries and packages that the project requires to ensure consistent, reliable, and reproducible environments across different development and production setups<br>- By explicitly stating these dependencies, the file helps in avoiding conflicts and potential issues arising from incompatible library versions, thereby facilitating smoother development workflows and deployment processes<br>- This is essential for maintaining the integrity and stability of the software across various platforms and installations.</td>
 			</tr>
 			</table>
@@ -155,7 +155,7 @@ Install Bit-Scry using one of the following methods:
 
 1. Clone the Bit-Scry repository:
 ```sh
-❯ git clone https://github.com/Shrijeet14/Bit-Scry
+❯ git clone https://github.com/SYT20/Deep-Learning-Cryptocurrency-Forecasting-Engine
 ```
 
 2. Navigate to the project directory:
@@ -192,7 +192,6 @@ Run the test suite using the following command:
 ❯ echo 'INSERT-TEST-COMMAND-HERE'
 ```
 
-
 ---
 ## 📌 Project Roadmap
 
@@ -202,48 +201,8 @@ Run the test suite using the following command:
 
 ---
 
-## 🔰 Contributing
-
-- **💬 [Join the Discussions](https://github.com/Shrijeet14/Bit-Scry/discussions)**: Share your insights, provide feedback, or ask questions.
-- **🐛 [Report Issues](https://github.com/Shrijeet14/Bit-Scry/issues)**: Submit bugs found or log feature requests for the `Bit-Scry` project.
-- **💡 [Submit Pull Requests](https://github.com/Shrijeet14/Bit-Scry/blob/main/CONTRIBUTING.md)**: Review open PRs, and submit your own PRs.
-
 <details closed>
 <summary>Contributing Guidelines</summary>
-
-1. **Fork the Repository**: Start by forking the project repository to your github account.
-2. **Clone Locally**: Clone the forked repository to your local machine using a git client.
-   ```sh
-   git clone https://github.com/Shrijeet14/Bit-Scry
-   ```
-3. **Create a New Branch**: Always work on a new branch, giving it a descriptive name.
-   ```sh
-   git checkout -b new-feature-x
-   ```
-4. **Make Your Changes**: Develop and test your changes locally.
-5. **Commit Your Changes**: Commit with a clear message describing your updates.
-   ```sh
-   git commit -m 'Implemented new feature x.'
-   ```
-6. **Push to github**: Push the changes to your forked repository.
-   ```sh
-   git push origin new-feature-x
-   ```
-7. **Submit a Pull Request**: Create a PR against the original project repository. Clearly describe the changes and their motivations.
-8. **Review**: Once your PR is reviewed and approved, it will be merged into the main branch. Congratulations on your contribution!
-</details>
-
-<details closed>
-<summary>Contributor Graph</summary>
-<br>
-<p align="left">
-   <a href="https://github.com{/Shrijeet14/Bit-Scry/}graphs/contributors">
-      <img src="https://contrib.rocks/image?repo=Shrijeet14/Bit-Scry">
-   </a>
-</p>
-</details>
-
----
 
 ## 🎗 License
 
